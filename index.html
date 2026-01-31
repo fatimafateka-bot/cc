@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Account Security Alert</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    padding: 28px;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1877f2;
+    margin-bottom: 12px;
+}
+
+.alert {
+    background: #fff3cd;
+    color: #856404;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+h2 {
+    color: #1c1e21;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 14px;
+    color: #606770;
+    line-height: 1.5;
+}
+
+.details {
+    background: #f5f6f7;
+    padding: 12px;
+    border-radius: 6px;
+    margin: 16px 0;
+    font-size: 13px;
+    color: #444;
+    text-align: left;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #1877f2;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #145dbf;
+}
+
+.footer {
+    margin-top: 18px;
+    font-size: 12px;
+    color: #8a8d91;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="logo">Security Center</div>
+
+    <div class="alert">
+        ⚠️ Unusual activity detected on your account
+    </div>
+
+    <h2>Account Temporarily Restricted</h2>
+
+    <p>
+        We detected suspicious behavior that may violate our community standards.
+        To protect your account, access has been temporarily limited.
+    </p>
+
+    <div class="details">
+        • Login attempt from a new location<br>
+        • Device not recognized<br>
+        • Time: Last 24 hours
+    </div>
+
+    <p>
+        Please verify your identity to restore full access.
+        This process helps us ensure your account remains secure.
+    </p>
+
+    <button onclick="continueVerification()">
+        Continue Verification
+    </button>
+
+    <div class="footer">
+        © 2026 Security Systems · All rights reserved
+    </div>
+</div>
+
+<script>
+function continueVerification() {
+    window.location.href = "https://request-now-reports-violation-fb.netlify.app/"; // replace your link
+}
+</script>
+
+</body>
+</html>
